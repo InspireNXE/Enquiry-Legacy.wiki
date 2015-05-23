@@ -1,0 +1,1 @@
+All Bing and Google branding are registered trademarks to their respective owners and do not belong to InspireNXE.
