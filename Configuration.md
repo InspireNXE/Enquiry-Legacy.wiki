@@ -44,7 +44,7 @@ Below is a detailed explanation of what each node is for, the default value and 
 
 |              Node                | Description                                                                                                      | Default Value(s) | Type         |
 |:--------------------------------:|:-----------------------------------------------------------------------------------------------------------------|:-----------------|:-------------|
-| `engines.bing.auth.account-key`  | The account key used for Bing authorization. Refer to the [[wiki page|Bing (Setup]] for details.                 | Empty            | String       |
+| `engines.bing.auth.account-key`  | The account key used for Bing authorization. Refer to the [[wiki page|Bing (Setup)]] for details.                | Empty            | String       |
 | `engines.bing.options.aliases`   | The aliases to use when registering the commands for Bing's search engine.                                       | bing, b          | List<String> |
 | `engines.google.auth.api-key`    | The api key used for Google authorization. Refer to the [[wiki page|Google (Setup)]] for details                 | Empty            | String       |
 | `engines.google.auth.search-id`  | The custom search engine id used for Google authorization. Refer to the [[wiki page|Google (Setup)]] for details | Empty            | String       |
