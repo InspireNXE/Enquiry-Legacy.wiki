@@ -6,10 +6,10 @@ Searching with Enquiry is simple enough. In order to search you can use `/enquir
 If you want to send the results to another player you can do `/enquiry <engine> NinjaGrinch Golden Apple`. This will send the results for 'Golden Apple' to the player 'NinjaGrinch'.
 
 ### Permissions
-Permissions are tied to the engine's command. If the player does not have the permission then the player may not search using that engine.
+Permissions are registered through the API of Enquiry based on the ID of the engine.
 
-|  Engine  | Permission                      |
-|:--------:|:--------------------------------|
-|   Bing   | `enquiry.command.search.bing`   |
-|  Google  | `enquiry.command.search.google` |
+|  Engine  | ID     | Permission                     |
+|:--------:|:-------|:-------------------------------|
+|   Bing   | bing   | `enquiry.command.search.bing`  |
+|  Google  | google |`enquiry.command.search.google` |
 
