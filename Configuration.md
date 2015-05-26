@@ -39,8 +39,8 @@ engines {
 }
 ```
 
-### Details
-Here is a breakdown of what each value represents, what changing it will accomplish and what values are valid.
+### Breakdown
+Below is a detailed explanation of what each node is for, the default value and the type it is.
 
 |              Node                | Description                                                                                                      | Default Value(s) | Type         |
 |:--------------------------------:|:-----------------------------------------------------------------------------------------------------------------|:-----------------|:-------------|
