@@ -1,7 +1,4 @@
-<img src=http://assets.inspirenxe.org/images/enquiry/google_logo.png width=143 height=51 />
-======
-
-Here we'll go through the process to get the values needed for `./config/enquiry.conf` to allow Google searching to work on your server.
+<img src=http://assets.inspirenxe.org/images/enquiry/google_logo.png width=143 height=51 /> Here we'll go through the process to get the values needed for `./config/enquiry.conf` to allow Google searching to work on your server.
 
 ### API Key
 1. The first thing you will want to do is head over [**here**](https://console.developers.google.com/project) and click the 'Create Project' button.
