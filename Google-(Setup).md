@@ -15,4 +15,4 @@ Here we'll go through the process to get the values needed for `./config/enquiry
 2. Add a site you desire to search (or a random website if you just want to search Google directly, more on that below), set the name and create the search engine.
 3. Once created, you can go to the search engine and under the 'Basics' tab click 'Search engine ID'. You can add it to the configuration file.
 
-Woohoo! You're done! Once you've put the keys in the configuration file you should now be able to search!
+Woohoo! You're done! Once you've put the keys in the configuration file (and rebooted your server) you should now be able to search!
